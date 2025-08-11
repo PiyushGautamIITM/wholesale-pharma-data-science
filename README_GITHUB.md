@@ -6,7 +6,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.24%2B-red.svg)](https://streamlit.io)
 [![Plotly](https://img.shields.io/badge/Plotly-5.15%2B-green.svg)](https://plotly.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/wholesale-pharma-analytics.svg)](https://github.com/yourusername/wholesale-pharma-analytics/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/PiyushGautamIITM/wholesale-pharma-data-science.svg)](https://github.com/PiyushGautamIITM/wholesale-pharma-data-science/stargazers)
 
 A comprehensive, interactive analytics platform built with **Streamlit** and **Python** for analyzing wholesale pharmaceutical business operations. Features advanced visualizations, machine learning predictions, and detailed business intelligence insights.
 
@@ -52,8 +52,8 @@ A comprehensive, interactive analytics platform built with **Streamlit** and **P
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/wholesale-pharma-analytics.git
-   cd wholesale-pharma-analytics
+   git clone https://github.com/PiyushGautamIITM/wholesale-pharma-data-science.git
+   cd wholesale-pharma-data-science
    ```
 
 2. **Set up virtual environment**
@@ -238,8 +238,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support & Contact
 
-- **Bug Reports**: [Open an Issue](https://github.com/yourusername/wholesale-pharma-analytics/issues)
-- **Feature Requests**: [Start a Discussion](https://github.com/yourusername/wholesale-pharma-analytics/discussions)
+- **Bug Reports**: [Open an Issue](https://github.com/PiyushGautamIITM/wholesale-pharma-data-science/issues)
+- **Feature Requests**: [Start a Discussion](https://github.com/PiyushGautamIITM/wholesale-pharma-data-science/discussions)
 - **General Questions**: Create an issue with the 'question' label
 
 ## Show Your Support
