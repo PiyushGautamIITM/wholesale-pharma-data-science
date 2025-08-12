@@ -199,7 +199,7 @@ def plot_seasonal_trends(df: pd.DataFrame):
         subplot_titles=('Monthly Revenue Trend', 'Quarterly Performance',
                        'Day of Week Analysis', 'Weekly Sales Pattern'),
         specs=[[{"type": "bar"}, {"type": "pie"}],
-               [{"type": "bar"}, {"type": "line"}]]
+               [{"type": "bar"}, {"type": "xy"}]]
     )
     
     # Monthly trend
